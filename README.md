@@ -18,7 +18,7 @@ FocusFuel is a **smart study & energy planner** web app designed to help student
 - Modern UI/UX principles
 
 ## Live Demo
-https://focusfuel-study-planner.vercel.app/
+https://focusfuelstudyhelper.vercel.app/
 
 ## Why FocusFuel?
 Students often burn out while studying. FocusFuel balances focus, energy, and breaks to boost productivity.
